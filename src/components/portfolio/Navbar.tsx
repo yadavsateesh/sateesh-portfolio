@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Moon, Sun, Menu, X } from "lucide-react";
+import { Moon, Sun, Menu, X, Download } from "lucide-react";
 import { useTheme } from "@/components/ThemeProvider";
 import { cn } from "@/lib/utils";
 
@@ -48,7 +48,7 @@ export const Navbar = () => {
             <a
               key={l.href}
               href={l.href}
-              className="px-3 py-2 text-sm text-muted-foreground hover:text-foreground transition-colors rounded-full"
+              className="px-4 py-2 text-sm text-muted-foreground hover:text-foreground transition-all duration-300 rounded-full hover:bg-accent/80"
             >
               {l.label}
             </a>
@@ -56,6 +56,14 @@ export const Navbar = () => {
         </nav>
 
         <div className="flex items-center gap-2">
+          <a
+            href="/resume.pdf"
+            download
+            className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-primary text-primary-foreground font-medium shadow-glow hover:shadow-elevated transition-all hover:-translate-y-0.5 text-sm"
+          >
+            <Download size={14} />
+            Resume
+          </a>
           <button
             onClick={toggleTheme}
             aria-label="Toggle theme"
@@ -81,11 +89,20 @@ export const Navbar = () => {
                 key={l.href}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="px-4 py-3 text-sm rounded-xl hover:bg-secondary transition-colors"
+                className="px-4 py-3 text-sm rounded-xl hover:bg-accent/80 active:bg-accent transition-all duration-300"
               >
                 {l.label}
               </a>
             ))}
+            <a
+              href="/resume.pdf"
+              download
+              onClick={() => setOpen(false)}
+              className="flex items-center gap-2 px-4 py-3 text-sm rounded-xl bg-gradient-primary text-primary-foreground font-medium shadow-glow hover:shadow-elevated active:scale-95 transition-all duration-300 mt-2"
+            >
+              <Download size={14} />
+              Download Resume
+            </a>
           </div>
         </div>
       )}

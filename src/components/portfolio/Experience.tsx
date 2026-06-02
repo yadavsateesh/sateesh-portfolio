@@ -4,7 +4,7 @@ const roles = [
   {
     company: "Globalia Soft LLP",
     title: "Backend Developer",
-    period: "2023 — Present",
+    period: "April-2025 — Present",
     points: [
       "Built and maintained Laravel APIs powering ecommerce and healthcare products.",
       "Improved query performance and reduced response times across critical endpoints.",
@@ -14,7 +14,7 @@ const roles = [
   {
     company: "Agami Tech",
     title: "Backend Developer",
-    period: "2022 — 2023",
+    period: "March-2024 — Nov-2024",
     points: [
       "Contributed core modules to Intalk.io, an enterprise IVR and call-center platform.",
       "Designed reliable APIs handling high call volumes and real-time event flows.",
@@ -24,7 +24,7 @@ const roles = [
   {
     company: "CHK Technology",
     title: "Backend Intern",
-    period: "2021 — 2022",
+    period: "July-2022 — Jan-2024",
     points: [
       "Shipped first production features in PHP/Laravel within weeks of joining.",
       "Built CRUD modules, auth flows, and helped maintain internal tooling.",

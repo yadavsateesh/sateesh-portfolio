@@ -1,4 +1,4 @@
-import { ArrowRight, Mail, Sparkles } from "lucide-react";
+import { ArrowRight, Download, Mail, Sparkles } from "lucide-react";
 
 export const Hero = () => {
   return (
@@ -53,13 +53,21 @@ export const Hero = () => {
               <Mail size={16} />
               Contact Me
             </a>
+            <a
+              href="/resume.pdf"
+              download
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full glass hover:bg-secondary font-medium transition-all hover:-translate-y-0.5"
+            >
+              <Download size={16} />
+              Download Resume
+            </a>
           </div>
 
           <div
             className="mt-14 flex flex-wrap justify-center gap-3 text-xs font-mono text-muted-foreground animate-fade-up"
             style={{ animationDelay: "320ms" }}
           >
-            {["Laravel", "PHP", "MySQL", "REST APIs", "Vue.js"].map((t) => (
+            {["PHP", "Laravel", "CodeIgniter", "REST APIs", "Vue.js", "JavaScript", "MySQL", "MariaDB", "Third-party API Integration", "Git", "Jira", "Basic Server Management", "Deployment"].map((t) => (
               <span key={t} className="px-3 py-1.5 rounded-full glass flex items-center gap-1.5">
                 <Sparkles size={10} className="text-primary" />
                 {t}

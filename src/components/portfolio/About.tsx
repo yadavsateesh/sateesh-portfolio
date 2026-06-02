@@ -1,9 +1,9 @@
 import { Code2, Database, Plug, Rocket } from "lucide-react";
 
 const stats = [
-  { label: "Years of Experience", value: "3.2+" },
-  { label: "Production Projects", value: "10+" },
-  { label: "APIs Shipped", value: "50+" },
+  { label: "Years of Experience", value: "3+" },
+  { label: "Production Projects", value: "05+" },
+  { label: "APIs", value: "50+" },
 ];
 
 const highlights = [
@@ -42,7 +42,7 @@ export const About = () => {
               Backend developer focused on impact, not noise.
             </h2>
             <p className="mt-6 text-muted-foreground leading-relaxed">
-              I'm a backend developer with 3.2+ years of experience building
+              I'm a backend developer with 3+ years of experience building
               production-grade systems with Laravel, PHP, and MySQL. My work spans
               CRM platforms, IVR systems, logistics tools, and ecommerce — all
               powered by clean APIs and well-thought-out data layers.

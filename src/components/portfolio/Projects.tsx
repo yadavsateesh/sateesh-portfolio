@@ -7,7 +7,7 @@ const projects = [
     problem: "Logistics teams juggling shipments, customers, and operations across disconnected tools.",
     role: "Backend Developer — modules, APIs, integrations.",
     features: ["Shipment tracking", "Customer CRM", "Role-based access", "Reporting APIs"],
-    stack: ["Laravel", "MySQL", "REST API", "Vue.js"],
+    stack: ["Laravel", "MySQL", "REST APIs"],
     link: "#",
   },
   {
@@ -15,8 +15,8 @@ const projects = [
     tagline: "Enterprise IVR System",
     problem: "Call centers needing reliable IVR flows with real-time monitoring and analytics.",
     role: "Backend Developer — telephony APIs and call flow logic.",
-    features: ["IVR builder", "Call routing", "Twilio integration", "Live dashboards"],
-    stack: ["Laravel", "PHP", "Twilio", "MySQL"],
+    features: ["IVR builder", "Call routing", "API integration", "Live dashboards"],
+    stack: ["Laravel", "PHP", "Node.js", "MySQL", "Lua", "AngularJs","FreeSWITCH"],
     link: "#",
   },
   {
@@ -24,8 +24,8 @@ const projects = [
     tagline: "Data Intelligence Platform",
     problem: "Turning scattered data sources into actionable intelligence for IT teams.",
     role: "Backend Developer — data pipelines and APIs.",
-    features: ["OCR ingestion", "Search APIs", "Data normalization", "Auth & roles"],
-    stack: ["Laravel", "MySQL", "OCR APIs", "REST"],
+    features: ["Search APIs", "Auth"],
+    stack: ["Python", "MySQL", "REST APIs"],
     link: "#",
   },
   {
@@ -33,8 +33,8 @@ const projects = [
     tagline: "Ecommerce Platform",
     problem: "A scalable storefront with reliable checkout and inventory management.",
     role: "Backend Developer — catalog, orders, and payments.",
-    features: ["Product catalog", "Cart & checkout", "Order management", "Admin panel"],
-    stack: ["Laravel", "MySQL", "Payment APIs"],
+    features: ["Product Management", "Cart & checkout", "Order management", "Admin panel", "Store panel","User panel"],
+    stack: ["CodeIgniter4", "MySQL", "Payment Gateway Integration"],
     link: "#",
   },
   {
@@ -58,7 +58,7 @@ export const Projects = () => {
               04 — Projects
             </div>
             <h2 className="text-4xl md:text-5xl font-bold gradient-text">
-              Selected work.
+              Project details.
             </h2>
             <p className="mt-4 text-muted-foreground">
               Real products I've built or contributed to in production.
