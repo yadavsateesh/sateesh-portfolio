@@ -54,7 +54,7 @@ export const Hero = () => {
               Contact Me
             </a>
             <a
-              href="/resume.pdf"
+              href="/Sateesh_Resume.pdf"
               download
               className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full glass hover:bg-secondary font-medium transition-all hover:-translate-y-0.5"
             >
@@ -67,7 +67,7 @@ export const Hero = () => {
             className="mt-14 flex flex-wrap justify-center gap-3 text-xs font-mono text-muted-foreground animate-fade-up"
             style={{ animationDelay: "320ms" }}
           >
-            {["PHP", "Laravel", "CodeIgniter", "REST APIs", "Vue.js", "JavaScript", "MySQL", "MariaDB", "Third-party API Integration", "Git", "Jira", "Basic Server Management", "Deployment"].map((t) => (
+            {["PHP", "Laravel", "CodeIgniter", "Vue.js", "REST APIs", "HTML", "CSS", "Bootstrap", "Ajax", "jQuery" ,"JavaScript", "MySQL", "MariaDB", "Redis", "Third-party API Integration", "Git", "Jira", "Basic Server Management", "Deployment", "AI Tools/Editer"].map((t) => (
               <span key={t} className="px-3 py-1.5 rounded-full glass flex items-center gap-1.5">
                 <Sparkles size={10} className="text-primary" />
                 {t}

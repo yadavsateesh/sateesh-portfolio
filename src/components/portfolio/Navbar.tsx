@@ -57,7 +57,7 @@ export const Navbar = () => {
 
         <div className="flex items-center gap-2">
           <a
-            href="/resume.pdf"
+            href="/Sateesh_Resume.pdf"
             download
             className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-primary text-primary-foreground font-medium shadow-glow hover:shadow-elevated transition-all hover:-translate-y-0.5 text-sm"
           >
@@ -95,7 +95,7 @@ export const Navbar = () => {
               </a>
             ))}
             <a
-              href="/resume.pdf"
+              href="/Sateesh_Resume.pdf"
               download
               onClick={() => setOpen(false)}
               className="flex items-center gap-2 px-4 py-3 text-sm rounded-xl bg-gradient-primary text-primary-foreground font-medium shadow-glow hover:shadow-elevated active:scale-95 transition-all duration-300 mt-2"

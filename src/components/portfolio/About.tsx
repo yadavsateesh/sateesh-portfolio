@@ -43,7 +43,7 @@ export const About = () => {
             </h2>
             <p className="mt-6 text-muted-foreground leading-relaxed">
               I'm a backend developer with 3+ years of experience building
-              production-grade systems with Laravel, PHP, and MySQL. My work spans
+              production-grade systems with PHP, Laravel, Vue.Js, and MySQL. My work spans
               CRM platforms, IVR systems, logistics tools, and ecommerce — all
               powered by clean APIs and well-thought-out data layers.
             </p>

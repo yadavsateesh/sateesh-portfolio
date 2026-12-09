@@ -4,22 +4,22 @@ const groups = [
   {
     icon: Server,
     title: "Backend",
-    items: ["PHP", "Laravel", "REST APIs", "Authentication", "Queues"],
+    items: ["PHP", "Laravel", "CodeIgniter", "Basic NodeJs", "REST APIs", "Authentication", "Queues"],
   },
   {
     icon: Layout,
     title: "Frontend",
-    items: ["JavaScript", "Vue.js", "AngularJS", "HTML/CSS", "Tailwind"],
+    items: ["Ajax", "jQuery", "JavaScript", "Vue.js", "AngularJS", "HTML/CSS", "Bootstrap", "Tailwind"],
   },
   {
     icon: Database,
     title: "Database",
-    items: ["MySQL", "MariaDB", "Query Optimization", "Migrations"],
+    items: ["MySQL", "MariaDB", "Redis", "Query Optimization", "Migrations"],
   },
   {
     icon: Wrench,
     title: "Tools & DevOps",
-    items: ["Git", "Jira", "Deployment", "Server Management", "Linux"],
+    items: ["Git", "Jira", "Deployment", "Server Management", "Linux", "AI Tools/Editers"],
   },
 ];
 

@@ -6,7 +6,7 @@ const projects = [
     tagline: "CRM + Logistics Platform",
     problem: "Logistics teams juggling shipments, customers, and operations across disconnected tools.",
     role: "Backend Developer — modules, APIs, integrations.",
-    features: ["Shipment tracking", "Customer CRM", "Role-based access", "Reporting APIs"],
+    features: ["Shipment tracking", "Customer CRM", "Role-based access", "Integration APIs"],
     stack: ["Laravel", "MySQL", "REST APIs"],
     link: "#",
   },
@@ -25,7 +25,7 @@ const projects = [
     problem: "Turning scattered data sources into actionable intelligence for IT teams.",
     role: "Backend Developer — data pipelines and APIs.",
     features: ["Search APIs", "Auth"],
-    stack: ["Python", "MySQL", "REST APIs"],
+    stack: ["Python","Vue.Js", "MySQL", "REST APIs"],
     link: "#",
   },
   {
@@ -43,7 +43,7 @@ const projects = [
     problem: "Doctors needing a clean panel to manage patients, appointments, and records.",
     role: "Backend Developer — APIs, auth, and clinical workflows.",
     features: ["Appointments", "Patient records", "Notifications (SMS)", "Secure auth"],
-    stack: ["Laravel", "MySQL", "SMS API"],
+    stack: ["Laravel", "MySQL", "Twilio SMS API"],
     link: "#",
   },
 ];

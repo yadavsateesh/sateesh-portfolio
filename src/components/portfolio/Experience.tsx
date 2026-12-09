@@ -4,7 +4,7 @@ const roles = [
   {
     company: "Globalia Soft LLP",
     title: "Backend Developer",
-    period: "April-2025 — Present",
+    period: "Jun-2025 — April-2026",
     points: [
       "Built and maintained Laravel APIs powering ecommerce and healthcare products.",
       "Improved query performance and reduced response times across critical endpoints.",
@@ -23,7 +23,7 @@ const roles = [
   },
   {
     company: "CHK Technology",
-    title: "Backend Intern",
+    title: "Backend Developer",
     period: "July-2022 — Jan-2024",
     points: [
       "Shipped first production features in PHP/Laravel within weeks of joining.",
